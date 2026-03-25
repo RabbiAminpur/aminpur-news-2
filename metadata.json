@@ -1,0 +1,5 @@
+{
+  "name": "Bangla News Portal",
+  "description": "A modern, responsive news portal application built with React and Tailwind CSS, featuring categories, featured news, and AI-powered summaries.",
+  "requestFramePermissions": []
+}
